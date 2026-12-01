@@ -365,6 +365,7 @@ export const prepareAndMigratePg = async (config: GenerateConfig) => {
 		});
 	} catch (e) {
 		console.error(e);
+		process.exit(1);
 	}
 };
 
@@ -403,6 +404,7 @@ export const prepareAndExportPg = async (config: ExportConfig) => {
 		console.log(sqlStatements.join('\n'));
 	} catch (e) {
 		console.error(e);
+		process.exit(1);
 	}
 };
 
@@ -582,6 +584,7 @@ export const prepareAndMigrateMysql = async (config: GenerateConfig) => {
 		});
 	} catch (e) {
 		console.error(e);
+		process.exit(1);
 	}
 };
 
@@ -732,6 +735,7 @@ export const prepareAndMigrateSingleStore = async (config: GenerateConfig) => {
 		});
 	} catch (e) {
 		console.error(e);
+		process.exit(1);
 	}
 };
 
@@ -764,6 +768,7 @@ export const prepareAndExportSinglestore = async (config: ExportConfig) => {
 		console.log(sqlStatements.join('\n'));
 	} catch (e) {
 		console.error(e);
+		process.exit(1);
 	}
 };
 
@@ -796,6 +801,7 @@ export const prepareAndExportMysql = async (config: ExportConfig) => {
 		console.log(sqlStatements.join('\n'));
 	} catch (e) {
 		console.error(e);
+		process.exit(1);
 	}
 };
 
@@ -859,6 +865,7 @@ export const prepareAndMigrateSqlite = async (config: GenerateConfig) => {
 		});
 	} catch (e) {
 		console.error(e);
+		process.exit(1);
 	}
 };
 
@@ -891,6 +898,7 @@ export const prepareAndExportSqlite = async (config: ExportConfig) => {
 		console.log(sqlStatements.join('\n'));
 	} catch (e) {
 		console.error(e);
+		process.exit(1);
 	}
 };
 
@@ -953,6 +961,7 @@ export const prepareAndMigrateLibSQL = async (config: GenerateConfig) => {
 		});
 	} catch (e) {
 		console.error(e);
+		process.exit(1);
 	}
 };
 
@@ -985,6 +994,7 @@ export const prepareAndExportLibSQL = async (config: ExportConfig) => {
 		console.log(sqlStatements.join('\n'));
 	} catch (e) {
 		console.error(e);
+		process.exit(1);
 	}
 };
 
